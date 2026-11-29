@@ -82,8 +82,8 @@ The full table, standard by standard, is
 Every binding describes its types the same way, so the TypeObjects match
 those other DDS implementations make from the same IDL.
 
-The current version is **0.3.0**
-([release](https://github.com/rustorb/rustorb-dds/releases/tag/v0.3.0),
+The current version is **0.4.0**
+([release](https://github.com/rustorb/rustorb-dds/releases/tag/v0.4.0),
 [changelog](https://github.com/rustorb/rustorb-dds/blob/main/CHANGELOG.md)).
 Before 1.0, a new minor version may change the API.
 
