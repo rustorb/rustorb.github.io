@@ -1,7 +1,7 @@
 # Naming service
 
-`rustorb-names` is a CosNaming server, a replacement for omniNames. It
-serves rustorb, omniORB, omniORBpy and JacORB clients alike.
+`rustorb-names` is a CosNaming server with persistence. It serves rustorb,
+omniORB, omniORBpy and JacORB clients alike.
 
 ```sh
 cargo install rustorb-naming

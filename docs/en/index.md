@@ -11,8 +11,8 @@ C++, Java, C#, C and Ruby.**
 rustorb speaks GIOP 1.0 to 1.2 over IIOP, SSLIOP and omniORB's Unix domain
 sockets, and is tested against
 omniORB, omniORBpy and JacORB in every combination of client, server and
-naming service. It aims to replace omniORB and omniORBpy in existing
-systems: the Python binding generates the same API as `omniidl -bpython`,
+naming service. It is built to fit into existing CORBA systems: the Python
+binding generates the same API as `omniidl -bpython`,
 and a compatibility package runs omniORBpy applications such as
 OpenRTM-aist-Python unchanged.
 
@@ -61,7 +61,7 @@ OpenRTM-aist-Python unchanged.
 - **Types**: Any, TypeCode, DynAny, `fixed`, `long double`, valuetypes
   (custom, truncatable, boxed, `supports`), abstract interfaces
 - **Naming Service**: CosNaming client and server, and the `rustorb-names`
-  daemon (a replacement for omniNames, with persistence)
+  daemon (interoperable with omniNames, with persistence)
 - **Asynchronous calls**: callback AMI (`sendc_` and reply handlers) for
   Python, C++, Java, C#, C and Ruby with `rustorb-idl -Wbami`, an optional async API for
   Rust

@@ -7,7 +7,7 @@
 
 **Rust でコアを書いた CORBA ORB です。Rust、Python、C++、Java、C#、C、Ruby から使えます。**
 
-rustorb は IIOP、SSLIOP、omniORB の Unix ドメインソケットの上で GIOP 1.0〜1.2 を話し、omniORB、omniORBpy、JacORB とのあいだで、クライアント・サーバ・ネーミングサービスのすべての組み合わせをテストしています。既存システムの omniORB / omniORBpy を置き換えることを目指しており、Python バインディングは `omniidl -bpython` と同じ API を生成します。互換パッケージを使えば、OpenRTM-aist-Python のような omniORBpy のアプリケーションをそのまま動かせます。
+rustorb は IIOP、SSLIOP、omniORB の Unix ドメインソケットの上で GIOP 1.0〜1.2 を話し、omniORB、omniORBpy、JacORB とのあいだで、クライアント・サーバ・ネーミングサービスのすべての組み合わせをテストしています。既存の CORBA システムにそのまま組み込めるように作っており、Python バインディングは `omniidl -bpython` と同じ API を生成します。互換パッケージを使えば、OpenRTM-aist-Python のような omniORBpy のアプリケーションをそのまま動かせます。
 
 <div class="grid cards" markdown>
 
@@ -42,7 +42,7 @@ rustorb は IIOP、SSLIOP、omniORB の Unix ドメインソケットの上で G
 - **プロトコル**: CDR、フラグメントを含む GIOP 1.0〜1.2、IOR、`corbaloc:` と `corbaname:`、コードセットのネゴシエーション、SSLIOP（rustls による TLS）、omniORB の `giop:unix` エンドポイント（Unix ドメインソケット、Linux と macOS）
 - **サーバ側**: 標準ポリシーを備えた POA、サーバントマネージャ、デフォルトサーバント、アダプタアクティベータ、3 つのスレッドモデル、`POAManagerFactory`
 - **型**: Any、TypeCode、DynAny、`fixed`、`long double`、valuetype（custom、truncatable、box、`supports`）、abstract interface
-- **ネーミングサービス**: CosNaming のクライアントとサーバ、`rustorb-names` デーモン（永続化つきの omniNames の代替）
+- **ネーミングサービス**: CosNaming のクライアントとサーバ、`rustorb-names` デーモン（omniNames と相互に使えます。永続化つき）
 - **非同期呼び出し**: Python・C++・Java・C#・C・Ruby のコールバック型 AMI（`sendc_` と返事のハンドラ、`rustorb-idl -Wbami`）、Rust の非同期 API
 - **その他**: DII / DSI と Portable Interceptors（すべての言語）、ポリシー、呼び出しタイムアウトと oneway の `SyncScope`、omniORBpy の `omniORB.URI`
 
