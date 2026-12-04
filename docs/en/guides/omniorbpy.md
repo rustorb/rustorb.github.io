@@ -63,7 +63,7 @@ orb.destroy()
 - `omniORB.setClientThreadCallDeadline`, `installTimeoutExceptionHandler`
   and the `sslTP` / `httpTP` modules are not there. TLS is set with the ORB
   options instead ([Transports](transports.md#tls-ssliop)).
-- omniNames works with rustorb, and `rustorb-names` (a replacement, with
+- omniNames works with rustorb, and `rustorb-names` (with
   persistence) works with omniORBpy: see [Naming service](../reference/naming.md).
 
 More: [omniorb-compat.md](https://github.com/rustorb/rustorb/blob/main/docs/omniorb-compat.md),

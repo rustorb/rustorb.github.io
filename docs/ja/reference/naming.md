@@ -1,6 +1,6 @@
 # ネーミングサービス
 
-`rustorb-names` は CosNaming のサーバで、omniNames の代わりに使えます。rustorb、omniORB、omniORBpy、JacORB のクライアントのどれにも使えます。
+`rustorb-names` は永続化つきの CosNaming のサーバです。rustorb、omniORB、omniORBpy、JacORB のクライアントのどれにも使えます。
 
 ```sh
 cargo install rustorb-naming

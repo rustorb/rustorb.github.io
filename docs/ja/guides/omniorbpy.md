@@ -49,6 +49,6 @@ orb.destroy()
 
 - システム例外のマイナーコードは omniORB のものではなく rustorb のものです。互換パッケージの定数も rustorb に合わせています。
 - `omniORB.setClientThreadCallDeadline`、`installTimeoutExceptionHandler`、`sslTP` / `httpTP` モジュールはありません。TLS は ORB オプションで設定します（[通信路](transports.md#tls-ssliop)）。
-- omniNames は rustorb から使えますし、`rustorb-names`（永続化つきの代替）は omniORBpy から使えます。[ネーミングサービス](../reference/naming.md)を見てください。
+- omniNames は rustorb から使えますし、`rustorb-names`（永続化つき）は omniORBpy から使えます。[ネーミングサービス](../reference/naming.md)を見てください。
 
 詳しくは [omniorb-compat.md](https://github.com/rustorb/rustorb/blob/main/docs/omniorb-compat.md)、[python-binding.md](https://github.com/rustorb/rustorb/blob/main/docs/python-binding.md) を見てください。
