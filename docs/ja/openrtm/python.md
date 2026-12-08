@@ -5,7 +5,7 @@ OpenRTM-aist-Python は `omniORB` と `CORBA` を import し、`omniidl -bpython
 ## インストール
 
 ```sh
-pip install rustorb rustorb-omniorb-compat rustorb-idl
+pip install "rustorb>=0.9.0" "rustorb-omniorb-compat>=0.9.0" rustorb-idl
 ```
 
 OpenRTM-aist-Python のビルドは、[RTM-Python-build-idl](https://github.com/OpenRTM/RTM-Python-build-idl) の `build_idl` コマンドでスタブを作ります。このコマンドの `omniidl` オプションで IDL コンパイラを指定できます。設定ファイルで `rustorb-idl` を指定し、`rustorb-idl` が入っている今の環境でビルドします。

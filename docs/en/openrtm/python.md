@@ -10,7 +10,7 @@ which takes omniidl's options.
 ## Install
 
 ```sh
-pip install rustorb rustorb-omniorb-compat rustorb-idl
+pip install "rustorb>=0.9.0" "rustorb-omniorb-compat>=0.9.0" rustorb-idl
 ```
 
 OpenRTM-aist-Python's build makes its stubs with the `build_idl` command of
