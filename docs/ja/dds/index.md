@@ -33,7 +33,7 @@ rustorb-dds は rustorb プロジェクトの DDS 側です。UDPv4 の上で DD
 - **型（DDS-XTypes 1.3）**: XCDR1 と XCDR2、final・appendable・mutable の型、`@key`、`@optional`、TypeObject と TypeInformation、assignability、TypeLookup サービス、DynamicData、ネットワークから型を知ったトピックの読み書き（Rust と Python）
 - **セキュリティ（DDS Security 1.2）**: 組み込みプラグインの PKI-DH、Permissions、AES-GCM-GMAC と、Logging、Data Tagging、PSK。Cargo の feature `security` で有効になります
 - **リクエストとリプライ（DDS-RPC 1.0）**: 全言語の Requester と Replier、ROS 2 のサービス
-- **ROS 2 と OpenRTM-aist**: ROS 2 ノードとの `std_msgs` のトピックと `example_interfaces` のサービス、OpenRTM-aist 2.0 のデータポート
+- **ROS 2 と OpenRTM-aist**: ROS 2 ノードとの `std_msgs` のトピックと `example_interfaces` のサービス、OpenRTM-aist 2.0 のデータポート。[rmw_rustorb](ros2.md) を使うと ROS 2 そのものが rustorb-dds の上で動きます
 - **CORBA との橋渡し**: `rustorb-dds-corba` が CORBA の TypeCode と any を XTypes の型と DynamicData に変換します（逆も）
 
 規格ごとの詳しい表は [docs/compliance.md](https://github.com/rustorb/rustorb-dds/blob/main/docs/compliance.md) にあります。概要は[相互接続と規格](interop.md)にまとめました。

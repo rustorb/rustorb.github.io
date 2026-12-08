@@ -59,7 +59,8 @@ rustorb ORB, but does not need the ORB.
 - **Requests and replies (DDS-RPC 1.0)**: Requester and Replier in every
   language, and ROS 2 services
 - **ROS 2 and OpenRTM-aist**: `std_msgs` topics and `example_interfaces`
-  services with ROS 2 nodes, and data ports of OpenRTM-aist 2.0
+  services with ROS 2 nodes, and data ports of OpenRTM-aist 2.0;
+  [rmw_rustorb](ros2.md) runs ROS 2 itself on rustorb-dds
 - **CORBA bridge**: `rustorb-dds-corba` turns CORBA TypeCodes and anys
   into XTypes types and DynamicData, and back
 
