@@ -70,6 +70,7 @@ plugins:
             Getting started: はじめに
             Interoperability: 相互接続と規格
             Performance: 性能
+            ROS 2 (rmw_rustorb): ROS 2（rmw_rustorb）
             Ruby and .NET: Ruby と .NET
             Features and status: 機能と状況
 
@@ -152,3 +153,4 @@ nav:
       - Getting started: dds/getting-started.md
       - Interoperability: dds/interop.md
       - Performance: dds/performance.md
+      - ROS 2 (rmw_rustorb): dds/ros2.md
