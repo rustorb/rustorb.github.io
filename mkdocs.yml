@@ -70,6 +70,8 @@ plugins:
             Getting started: はじめに
             Interoperability: 相互接続と規格
             Performance: 性能
+            Ruby and .NET: Ruby と .NET
+            Features and status: 機能と状況
 
 extra_css:
   - assets/stylesheets/extra.css
@@ -93,7 +95,11 @@ markdown_extensions:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
   - pymdownx.snippets
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tabbed:
       alternate_style: true
 
@@ -129,6 +135,13 @@ nav:
       - Timeouts and SyncScope: guides/timeouts.md
       - Coming from omniORBpy: guides/omniorbpy.md
       - Speed and tuning: guides/tuning.md
+  - OpenRTM-aist:
+      - openrtm/index.md
+      - Features and status: openrtm/features.md
+      - C++: openrtm/cpp.md
+      - Python: openrtm/python.md
+      - Java: openrtm/java.md
+      - Ruby and .NET: openrtm/ruby-dotnet.md
   - Reference:
       - ORB options: reference/orb-options.md
       - Naming service: reference/naming.md
