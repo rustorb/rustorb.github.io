@@ -49,6 +49,29 @@ RMW_IMPLEMENTATION=rmw_fastrtps_cpp ros2 run demo_nodes_cpp listener
 
 Not yet: network flow endpoints, dynamic messages, publisher and subscription allocations, the discovery range and static peers of `rmw_init`.
 
+## Performance
+
+Measured with [performance_test](https://gitlab.com/ApexAI/performance_test) (Apex.AI) on ROS 2 Jazzy, with a publisher process and a subscriber process on one host (Core i7-8700K, Ubuntu, Linux 7.0), a single threaded executor of rclcpp and KEEP_LAST 16. The same image runs the three implementations: rmw_rustorb (2026-12-08), `rmw_fastrtps_cpp` 8.4.5 with Fast DDS 2.14.6, and `rmw_cyclonedds_cpp` 2.2.4 with Cyclone DDS 0.10.5. Each number is one run of 15 s, BEST_EFFORT / RELIABLE.
+
+Latency at 1000 messages a second, mean in microseconds:
+
+| Message | rmw_rustorb | rmw_fastrtps_cpp | rmw_cyclonedds_cpp |
+| --- | --- | --- | --- |
+| 1 KB | 110 / 114 | 99 / 121 | 96 / 102 |
+| 64 KB | 112 / 116 | 141 / 130 | 115 / 107 |
+| 1 MB | 335 / 319 | 255 (70% lost) / 7045 | 606 / 830 |
+| 1 MB, loaned | 209 / 219 | 159 / 169 | - |
+
+Messages received in a second when the publisher sends as fast as it can:
+
+| Message | rmw_rustorb | rmw_fastrtps_cpp | rmw_cyclonedds_cpp |
+| --- | --- | --- | --- |
+| 1 KB | 150799 / 124312 | 93638 / 91390 | 196862 / 172621 |
+| 64 KB | 75250 / 68288 | 71668 / 43744 | 31403 / 30804 |
+| 1 MB | 7250 / 6992 | 6152 / 3077 | 2095 / 1358 |
+
+Every run, and how to repeat it, is in [bench/](https://github.com/rustorb/rmw_rustorb/tree/main/bench) of the repository.
+
 ## How it is tested
 
 Every pull request builds and tests it on Jazzy, Lyrical and Rolling:

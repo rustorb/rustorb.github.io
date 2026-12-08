@@ -49,6 +49,29 @@ RMW_IMPLEMENTATION=rmw_fastrtps_cpp ros2 run demo_nodes_cpp listener
 
 まだないもの: network flow endpoint、dynamic message、publisher と subscription の allocation、`rmw_init` の discovery range と static peers。
 
+## 性能
+
+[performance_test](https://gitlab.com/ApexAI/performance_test)（Apex.AI）で、ROS 2 Jazzy 上で計測しました。1 台のホスト（Core i7-8700K、Ubuntu、Linux 7.0）で送信プロセスと受信プロセスを動かし、rclcpp の single threaded executor、KEEP_LAST 16 です。同じイメージで 3 つの実装を動かしています。rmw_rustorb（2026-12-08 時点）、`rmw_fastrtps_cpp` 8.4.5（Fast DDS 2.14.6）、`rmw_cyclonedds_cpp` 2.2.4（Cyclone DDS 0.10.5）です。数字はどれも 15 秒の計測 1 回のもので、BEST_EFFORT / RELIABLE の順です。
+
+毎秒 1000 通のときの遅延（平均、マイクロ秒）:
+
+| メッセージ | rmw_rustorb | rmw_fastrtps_cpp | rmw_cyclonedds_cpp |
+| --- | --- | --- | --- |
+| 1 KB | 110 / 114 | 99 / 121 | 96 / 102 |
+| 64 KB | 112 / 116 | 141 / 130 | 115 / 107 |
+| 1 MB | 335 / 319 | 255（70% 喪失）/ 7045 | 606 / 830 |
+| 1 MB、貸し出し | 209 / 219 | 159 / 169 | - |
+
+送信側ができるだけ速く送ったときに、1 秒に受け取れた数:
+
+| メッセージ | rmw_rustorb | rmw_fastrtps_cpp | rmw_cyclonedds_cpp |
+| --- | --- | --- | --- |
+| 1 KB | 150799 / 124312 | 93638 / 91390 | 196862 / 172621 |
+| 64 KB | 75250 / 68288 | 71668 / 43744 | 31403 / 30804 |
+| 1 MB | 7250 / 6992 | 6152 / 3077 | 2095 / 1358 |
+
+すべての計測結果と再現の手順は、リポジトリの [bench/](https://github.com/rustorb/rmw_rustorb/tree/main/bench) にあります。
+
 ## 試験
 
 プルリクエストごとに Jazzy、Lyrical、Rolling でビルドして試験しています。
