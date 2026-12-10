@@ -105,9 +105,9 @@ git clone https://github.com/rustorb/rustorb-dds
 mvn -f rustorb-dds/java/pom.xml install
 ```
 
-This makes `java/target/rustorb-dds-0.4.0.jar` and
+This makes `java/target/rustorb-dds-0.5.0.jar` and
 `target/release/librustorb_dds_ffi.so` (`.dylib`, `.dll`), and installs
-the jar in the local Maven repository as `org.rustorb:rustorb-dds:0.4.0`.
+the jar in the local Maven repository as `org.rustorb:rustorb-dds:0.5.0`.
 Run your program with `--enable-native-access=ALL-UNNAMED`, and tell it
 where `librustorb_dds_ffi` is: the system property
 `rustorb.dds.ffi.library`, the environment variable
@@ -133,10 +133,10 @@ Download `rustorb-dds-native-<version>-<platform>` from the
 (glibc 2.28), macOS arm64 and x86_64, and Windows x64.
 
 ```sh
-curl -LO https://github.com/rustorb/rustorb-dds/releases/download/v0.4.0/rustorb-dds-native-0.4.0-linux-x86_64.tar.gz
-tar xzf rustorb-dds-native-0.4.0-linux-x86_64.tar.gz
-cc -std=c11 -Irustorb-dds-native-0.4.0-linux-x86_64/include main.c \
-   rustorb-dds-native-0.4.0-linux-x86_64/lib/librustorb_dds_ffi.a -lpthread -ldl -lm
+curl -LO https://github.com/rustorb/rustorb-dds/releases/download/v0.5.0/rustorb-dds-native-0.5.0-linux-x86_64.tar.gz
+tar xzf rustorb-dds-native-0.5.0-linux-x86_64.tar.gz
+cc -std=c11 -Irustorb-dds-native-0.5.0-linux-x86_64/include main.c \
+   rustorb-dds-native-0.5.0-linux-x86_64/lib/librustorb_dds_ffi.a -lpthread -ldl -lm
 ```
 
 Every function starts with `rdds_`; the rules for callers are at the top

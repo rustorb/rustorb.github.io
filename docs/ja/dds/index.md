@@ -52,7 +52,7 @@ rustorb-dds は rustorb プロジェクトの DDS 側です。UDPv4 の上で DD
 
 どのバインディングも型を同じように記述するので、TypeObject は同じ IDL からほかの DDS 実装が作るものと一致します。
 
-現在のバージョンは **0.4.0** です（[リリース](https://github.com/rustorb/rustorb-dds/releases/tag/v0.4.0)、[変更履歴](https://github.com/rustorb/rustorb-dds/blob/main/CHANGELOG.md)）。1.0 までは、マイナーバージョンが上がると API が変わることがあります。
+現在のバージョンは **0.5.0** です（[リリース](https://github.com/rustorb/rustorb-dds/releases/tag/v0.5.0)、[変更履歴](https://github.com/rustorb/rustorb-dds/blob/main/CHANGELOG.md)）。1.0 までは、マイナーバージョンが上がると API が変わることがあります。
 
 ## まだないもの
 
