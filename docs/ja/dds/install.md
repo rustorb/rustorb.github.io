@@ -36,7 +36,7 @@ ORB で使うものと同じコンパイラです（[インストール](../inst
 
 ```toml
 [dependencies]
-rustorb-dds = "0.4"
+rustorb-dds = "0.5"
 rustorb-typesupport = "0.6"   # 生成コードが使う
 
 [build-dependencies]

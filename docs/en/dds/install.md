@@ -41,7 +41,7 @@ type can travel over both CORBA and DDS (as OpenRTM-aist does).
 
 ```toml
 [dependencies]
-rustorb-dds = "0.4"
+rustorb-dds = "0.5"
 rustorb-typesupport = "0.6"   # used by the generated code
 
 [build-dependencies]
