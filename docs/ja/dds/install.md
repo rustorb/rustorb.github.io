@@ -36,7 +36,7 @@ ORB で使うものと同じコンパイラです（[インストール](../inst
 
 ```toml
 [dependencies]
-rustorb-dds = "0.4"
+rustorb-dds = "0.5"
 rustorb-typesupport = "0.6"   # 生成コードが使う
 
 [build-dependencies]
@@ -88,7 +88,7 @@ git clone https://github.com/rustorb/rustorb-dds
 mvn -f rustorb-dds/java/pom.xml install
 ```
 
-`java/target/rustorb-dds-0.4.0.jar` と `target/release/librustorb_dds_ffi.so`（`.dylib`、`.dll`）ができ、jar はローカルの Maven リポジトリに `org.rustorb:rustorb-dds:0.4.0` として入ります。プログラムは `--enable-native-access=ALL-UNNAMED` を付けて実行し、`librustorb_dds_ffi` の場所を、システムプロパティ `rustorb.dds.ffi.library`、環境変数 `RUSTORB_DDS_FFI_LIBRARY`、`java.library.path` のどれかで教えます。[C のアーカイブ](#c_1)の共有ライブラリも使えます。
+`java/target/rustorb-dds-0.5.0.jar` と `target/release/librustorb_dds_ffi.so`（`.dylib`、`.dll`）ができ、jar はローカルの Maven リポジトリに `org.rustorb:rustorb-dds:0.5.0` として入ります。プログラムは `--enable-native-access=ALL-UNNAMED` を付けて実行し、`librustorb_dds_ffi` の場所を、システムプロパティ `rustorb.dds.ffi.library`、環境変数 `RUSTORB_DDS_FFI_LIBRARY`、`java.library.path` のどれかで教えます。[C のアーカイブ](#c_1)の共有ライブラリも使えます。
 
 ## .NET
 
@@ -103,10 +103,10 @@ dotnet add package Rustorb.Dds
 [GitHub Release](https://github.com/rustorb/rustorb-dds/releases/latest) から `rustorb-dds-native-<version>-<platform>`（`.tar.gz`、Windows は `.zip`）をダウンロードします。`include/rustorb/dds.h` と、共有・静的の `librustorb_dds_ffi` が入っています。Linux x86_64・aarch64（glibc 2.28）、macOS arm64・x86_64、Windows x64 向けです。
 
 ```sh
-curl -LO https://github.com/rustorb/rustorb-dds/releases/download/v0.4.0/rustorb-dds-native-0.4.0-linux-x86_64.tar.gz
-tar xzf rustorb-dds-native-0.4.0-linux-x86_64.tar.gz
-cc -std=c11 -Irustorb-dds-native-0.4.0-linux-x86_64/include main.c \
-   rustorb-dds-native-0.4.0-linux-x86_64/lib/librustorb_dds_ffi.a -lpthread -ldl -lm
+curl -LO https://github.com/rustorb/rustorb-dds/releases/download/v0.5.0/rustorb-dds-native-0.5.0-linux-x86_64.tar.gz
+tar xzf rustorb-dds-native-0.5.0-linux-x86_64.tar.gz
+cc -std=c11 -Irustorb-dds-native-0.5.0-linux-x86_64/include main.c \
+   rustorb-dds-native-0.5.0-linux-x86_64/lib/librustorb_dds_ffi.a -lpthread -ldl -lm
 ```
 
 関数はすべて `rdds_` で始まり、呼び出し側の決まりはヘッダの先頭にあります。C ABI の設計は [docs/c-abi.md](https://github.com/rustorb/rustorb-dds/blob/main/docs/c-abi.md) にあります。
