@@ -19,7 +19,33 @@ design is in
 | Ruby | [openrtm-aist-ruby](https://github.com/rustorb/openrtm-aist-ruby) | Ruby 3.1+, a C extension |
 | .NET | [openrtm-aist-dotnet](https://github.com/rustorb/openrtm-aist-dotnet) | .NET 8+, P/Invoke |
 
-## Build
+## Install
+
+Both need an installed OpenRTM-aist 2.x and librtmc built against it.
+Prebuilt librtmc for openrtm.org's OpenRTM-aist 2.1.0 packages (Ubuntu 22.04,
+24.04, Windows) is on the [librtmc releases](https://github.com/rustorb/openrtm-aist-c/releases).
+Then:
+
+=== "Ruby"
+
+    ```sh
+    OPENRTM_DIR=/opt/openrtm gem install openrtm-aist -- --with-rtmc-dir=/opt/rtmc
+    ```
+
+    [openrtm-aist on RubyGems](https://rubygems.org/gems/openrtm-aist). The gem
+    builds its C extension when it is installed.
+
+=== ".NET"
+
+    ```sh
+    dotnet add package OpenRTM.Aist
+    ```
+
+    [OpenRTM.Aist on NuGet](https://www.nuget.org/packages/OpenRTM.Aist). The
+    package does not include librtmc: it loads the installed one (on the
+    library path, or `RTMC_DIR`).
+
+## Build from source
 
 librtmc builds against an installed OpenRTM-aist:
 

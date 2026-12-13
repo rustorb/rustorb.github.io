@@ -68,6 +68,6 @@ flowchart TB
 ## 未対応のことと既知の制限
 
 - Ruby と .NET：オブジェクト参照を渡すサービスのオペレーション。
-- Ruby と .NET のパッケージは公開しておらず、ソースからビルドします。openrtm.org のパッケージ（Ubuntu、Windows）向けにビルドした librtmc は、librtmc のリリースに付けます。
+- Ruby の gem（`openrtm-aist`）と NuGet パッケージ（`OpenRTM.Aist`）には、librtmc と OpenRTM-aist は含まれません。先にインストールしてください。openrtm.org のパッケージ（Ubuntu、Windows）向けにビルドした librtmc は、librtmc のリリースに付けています。
 - OpenRTM-aist 2.0.2 と 2.1.0 自体の問題：ビッグエンディアンの push コネクタと、`shared_memory` での pull は動きません。また、マネージャに CORBA サーバントが必要です。現在の master では動きます。librtmc のテストは、リリース版ではこれらを外しています。
 - Windows：librtmc はビルドできます。Ruby と .NET は Windows では未確認です。
