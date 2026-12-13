@@ -95,9 +95,10 @@ None of these changes has been proposed to OpenRTM-aist upstream yet.
 ## Not yet / known limits
 
 - Ruby and .NET: service operations that pass object references.
-- Ruby and .NET packages are not published; they are built from source.
-  Prebuilt librtmc archives for openrtm.org's packages (Ubuntu, Windows)
-  come with librtmc's releases.
+- The Ruby gem (`openrtm-aist`) and the NuGet package (`OpenRTM.Aist`) do
+  not include librtmc or OpenRTM-aist: install them first. Prebuilt librtmc
+  archives for openrtm.org's packages (Ubuntu, Windows) come with librtmc's
+  releases.
 - OpenRTM-aist 2.0.2 and 2.1.0 themselves: big endian push connectors and
   pull over `shared_memory` do not work, and the manager needs its CORBA
   servant. Current master works; librtmc's tests leave these out on the

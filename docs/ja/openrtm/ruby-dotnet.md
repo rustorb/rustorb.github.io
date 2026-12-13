@@ -8,7 +8,27 @@ Ruby や C# のコンポーネントは、[librtmc](https://github.com/rustorb/o
 | Ruby | [openrtm-aist-ruby](https://github.com/rustorb/openrtm-aist-ruby) | Ruby 3.1 以降、C 拡張 |
 | .NET | [openrtm-aist-dotnet](https://github.com/rustorb/openrtm-aist-dotnet) | .NET 8 以降、P/Invoke |
 
-## ビルド
+## インストール
+
+どちらも、インストール済みの OpenRTM-aist 2.x と、それに対してビルドした librtmc が必要です。openrtm.org の OpenRTM-aist 2.1.0 パッケージ（Ubuntu 22.04、24.04、Windows）向けにビルドした librtmc は、[librtmc のリリース](https://github.com/rustorb/openrtm-aist-c/releases)にあります。そのうえで：
+
+=== "Ruby"
+
+    ```sh
+    OPENRTM_DIR=/opt/openrtm gem install openrtm-aist -- --with-rtmc-dir=/opt/rtmc
+    ```
+
+    [RubyGems の openrtm-aist](https://rubygems.org/gems/openrtm-aist)。C 拡張はインストール時にビルドされます。
+
+=== ".NET"
+
+    ```sh
+    dotnet add package OpenRTM.Aist
+    ```
+
+    [NuGet の OpenRTM.Aist](https://www.nuget.org/packages/OpenRTM.Aist)。パッケージに librtmc は含まれず、インストール済みのもの（ライブラリパス上、または `RTMC_DIR`）を読み込みます。
+
+## ソースからビルド
 
 librtmc は、インストール済みの OpenRTM-aist に対してビルドします。
 

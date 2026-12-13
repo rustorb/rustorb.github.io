@@ -15,7 +15,7 @@ C++ OpenRTM-aist that does not depend on the ORB.
 | [C++](cpp.md) | OpenRTM-aist built with `-DCORBA=rustorb` (rustorb's classic C++ mapping) | builds and runs (fork) |
 | [Python](python.md) | OpenRTM-aist-Python on rustorb's Python mapping and its omniORBpy-compatible modules, stubs from `rustorb-idl` | runs (OpenRTM-aist-Python unchanged) |
 | [Java](java.md) | OpenRTM-aist-Java on rustorb's Java mapping (JDK 22+) | builds and runs (fork) |
-| [Ruby and .NET](ruby-dotnet.md) | components in Ruby or C# on librtmc, over the C++ OpenRTM-aist on omniORB or rustorb | works, from source |
+| [Ruby and .NET](ruby-dotnet.md) | components in Ruby or C# on librtmc, over the C++ OpenRTM-aist on omniORB or rustorb | works; gem `openrtm-aist`, NuGet `OpenRTM.Aist` 0.1.0 |
 
 The changes to OpenRTM-aist itself are kept on rustorb's forks for now and
 have not been proposed upstream. Everything below is checked across
