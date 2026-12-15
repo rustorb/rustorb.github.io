@@ -50,7 +50,7 @@ lib/cmake/rustorb/           CMake パッケージ
 `-DCMAKE_PREFIX_PATH=$HOME/rustorb` でディレクトリを CMake に教え、次のように書きます。
 
 ```cmake
-find_package(rustorb 0.6 REQUIRED)
+find_package(rustorb 0.10 REQUIRED)
 
 # rustorb-idl -bc++11 を実行し、${CMAKE_CURRENT_BINARY_DIR}/idl に出力する
 rustorb_idl_generate(SOURCES Echo.idl)

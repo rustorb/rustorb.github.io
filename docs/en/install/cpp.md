@@ -57,7 +57,7 @@ lib/cmake/rustorb/           the CMake package
 Point CMake at the directory with `-DCMAKE_PREFIX_PATH=$HOME/rustorb`, and:
 
 ```cmake
-find_package(rustorb 0.6 REQUIRED)
+find_package(rustorb 0.10 REQUIRED)
 
 # runs rustorb-idl -bc++11; the output goes to ${CMAKE_CURRENT_BINARY_DIR}/idl
 rustorb_idl_generate(SOURCES Echo.idl)
