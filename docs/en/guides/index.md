@@ -11,6 +11,8 @@ guides show the rest of what rustorb does, one feature at a time:
     objects passed by value, shared or not
 -   **[DII and DSI](dii-dsi.md)**: calling and serving operations without
     generated code
+-   **[Interface Repository](ifr.md)**: serving your IDL at run time,
+    reading it from several hosts, and writing it back as IDL
 -   **[Callback AMI](ami.md)**: calls that return at once, with the reply
     delivered to a handler
 -   **[Transports](transports.md)**: TLS, Unix domain sockets, callbacks

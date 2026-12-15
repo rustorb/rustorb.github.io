@@ -19,6 +19,7 @@
 | Any と TypeCode | [any-typecode.md](https://github.com/rustorb/rustorb/blob/main/docs/any-typecode.md), [DynAny](https://github.com/rustorb/rustorb/blob/main/docs/dynany.md) |
 | valuetype | [valuetype.md](https://github.com/rustorb/rustorb/blob/main/docs/valuetype.md) |
 | DII / DSI | [dii-dsi.md](https://github.com/rustorb/rustorb/blob/main/docs/dii-dsi.md) |
+| インタフェースリポジトリ | [interface-repository.md](https://github.com/rustorb/rustorb/blob/main/docs/interface-repository.md) |
 | SSLIOP | [ssliop.md](https://github.com/rustorb/rustorb/blob/main/docs/ssliop.md) |
 | Unix ドメインソケット（`giop:unix`） | [unix-transport.md](https://github.com/rustorb/rustorb/blob/main/docs/unix-transport.md) |
 | 双方向 GIOP | [bidir-giop.md](https://github.com/rustorb/rustorb/blob/main/docs/bidir-giop.md) |
@@ -33,7 +34,7 @@
 
 ## 対象外のもの
 
-CORBA Component Model、イベントサービスと通知サービス、インタフェースリポジトリ、CSIv2、C++98 マッピングは対象外です。IDL 4 の `map` と `@optional` は GIOP でのエンコードが決まっていないため、エラーになります。他の ORB との既知の違いは[interop/known-failures.txt](https://github.com/rustorb/rustorb/blob/main/interop/known-failures.txt)にまとめています。
+CORBA Component Model、イベントサービスと通知サービス、インタフェースリポジトリへの書き込み、CSIv2、C++98 マッピングは対象外です。IDL 4 の `map` と `@optional` は GIOP でのエンコードが決まっていないため、エラーになります。他の ORB との既知の違いは[interop/known-failures.txt](https://github.com/rustorb/rustorb/blob/main/interop/known-failures.txt)にまとめています。
 
 ## 質問・不具合
 

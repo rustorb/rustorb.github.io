@@ -10,7 +10,7 @@ OpenRTM-aist-Java は、標準では JDK 8、`idlj`、JDK の ORB でビルド�
 pip install rustorb-idl
 git clone -b claude/project-thread-gcvvku https://github.com/rustorb/OpenRTM-aist-Java.git
 cd OpenRTM-aist-Java/jp.go.aist.rtm.RTC
-ant buildAllRustOrb -Drustorb.jar=/path/to/rustorb-0.9.0.jar
+ant buildAllRustOrb -Drustorb.jar=/path/to/rustorb-0.10.0.jar
 ```
 
 IDL は `rustorb-idl -bjava -Wbidlj_names` でコンパイルされます。このオプションで、クラス名が `idlj` と同じになります。コンポーネントは `--enable-native-access=ALL-UNNAMED -Drustorb.ffi.library=<librustorb_ffi のパス>` を付けて実行します。

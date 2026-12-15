@@ -8,8 +8,8 @@ and `Echo.idl` written ([Tutorial](index.md), steps 1–3).
 ```sh
 cargo new echo-rs
 cd echo-rs
-cargo add rustorb-core@0.6 rustorb-naming@0.6
-cargo add --build rustorb-codegen@0.2
+cargo add rustorb-core@0.10 rustorb-naming@0.10
+cargo add --build rustorb-codegen@0.10
 mkdir idl && cp ../Echo.idl idl/
 rm src/main.rs && mkdir src/bin
 ```

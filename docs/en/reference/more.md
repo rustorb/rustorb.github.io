@@ -21,6 +21,7 @@ The design documents live in the
 | Any and TypeCode | [any-typecode.md](https://github.com/rustorb/rustorb/blob/main/docs/any-typecode.md), [DynAny](https://github.com/rustorb/rustorb/blob/main/docs/dynany.md) |
 | Valuetypes | [valuetype.md](https://github.com/rustorb/rustorb/blob/main/docs/valuetype.md) |
 | DII / DSI | [dii-dsi.md](https://github.com/rustorb/rustorb/blob/main/docs/dii-dsi.md) |
+| Interface Repository | [interface-repository.md](https://github.com/rustorb/rustorb/blob/main/docs/interface-repository.md) |
 | SSLIOP | [ssliop.md](https://github.com/rustorb/rustorb/blob/main/docs/ssliop.md) |
 | Unix domain sockets (`giop:unix`) | [unix-transport.md](https://github.com/rustorb/rustorb/blob/main/docs/unix-transport.md) |
 | Bidirectional GIOP | [bidir-giop.md](https://github.com/rustorb/rustorb/blob/main/docs/bidir-giop.md) |
@@ -35,8 +36,8 @@ The design documents live in the
 
 ## What is not there
 
-The CORBA Component Model, the Event and Notification services, the
-Interface Repository, CSIv2 and the C++98 mapping are out of scope. IDL 4
+The CORBA Component Model, the Event and Notification services, writing to
+the Interface Repository, CSIv2 and the C++98 mapping are out of scope. IDL 4
 `map` and `@optional` have no GIOP encoding and are rejected. The known
 differences from other ORBs are listed in
 [interop/known-failures.txt](https://github.com/rustorb/rustorb/blob/main/interop/known-failures.txt).

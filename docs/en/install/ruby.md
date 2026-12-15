@@ -13,7 +13,7 @@ or later to generate code from IDL.
 ## Install the gem
 
 ```sh
-gem install rustorb -v 0.9.0
+gem install rustorb -v 0.10.0
 ```
 
 or, with Bundler, `gem "rustorb", "~> 0.9"` in the `Gemfile`. On Debian and

@@ -6,6 +6,7 @@ rustorb は crates.io のクレート群です。**Rust 1.85** 以降（edition 
 | --- | --- |
 | [`rustorb-core`](https://crates.io/crates/rustorb-core) | ORB 本体: `Orb`、POA、Any、TypeCode、valuetype、DII/DSI |
 | [`rustorb-naming`](https://crates.io/crates/rustorb-naming) | CosNaming のスタブ（`NamingContext`、`NamingContextExt`）と `rustorb-names` デーモン |
+| [`rustorb-ifr`](https://crates.io/crates/rustorb-ifr) | 読み取り専用の[インタフェースリポジトリ](../guides/ifr.md)：`rustorb-ifr` デーモンと IFR のクライアントのスタブ |
 | [`rustorb-codegen`](https://crates.io/crates/rustorb-codegen) | ビルドスクリプトから `rustorb-idl -brust` を実行する |
 | `rustorb-cdr`、`rustorb-giop` | CDR と GIOP（コアが使う） |
 | `rustorb-ffi` | C++ と Java のバインディングが使う C ABI |
@@ -13,19 +14,19 @@ rustorb は crates.io のクレート群です。**Rust 1.85** 以降（edition 
 ## クレートを追加する
 
 ```sh
-cargo add rustorb-core@0.6 rustorb-naming@0.6
-cargo add --build rustorb-codegen@0.2
+cargo add rustorb-core@0.10 rustorb-naming@0.10
+cargo add --build rustorb-codegen@0.10
 ```
 
 `Cargo.toml` に直接書く場合:
 
 ```toml
 [dependencies]
-rustorb-core = "0.6"
-rustorb-naming = "0.6"     # ネーミングサービスを使う場合
+rustorb-core = "0.10"
+rustorb-naming = "0.10"     # ネーミングサービスを使う場合
 
 [build-dependencies]
-rustorb-codegen = "0.2"
+rustorb-codegen = "0.10"
 ```
 
 ## IDL コンパイラを入れる

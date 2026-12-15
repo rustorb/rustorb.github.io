@@ -88,7 +88,7 @@ valuetypes shared among the arguments stay shared
 ([Any and valuetypes](any-valuetype.md#valuetypes-in-an-any)).
 
 Not supported: contexts (`ctx`, `ctxlist`, `get_default_context`) raise
-`NO_IMPLEMENT`, and `create_operation_list` needs an interface repository,
-which rustorb does not have.
+`NO_IMPLEMENT`. `create_operation_list` builds the arguments from an
+`OperationDef` of an [Interface Repository](ifr.md#call-through-the-dii).
 
 More: [dii-dsi.md](https://github.com/rustorb/rustorb/blob/main/docs/dii-dsi.md).
