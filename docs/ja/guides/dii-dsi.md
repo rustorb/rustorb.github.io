@@ -73,6 +73,6 @@ orb.destroy()
 
 C++ と Java では要求の any が valuetype を参照で持つので、引数の間で共有した valuetype は共有のまま届きます（[Any と valuetype](any-valuetype.md#valuetypes-in-an-any)）。
 
-使えないもの：コンテキスト（`ctx`、`ctxlist`、`get_default_context`）は `NO_IMPLEMENT` です。`create_operation_list` はインタフェースリポジトリが要るので、ありません。
+使えないもの：コンテキスト（`ctx`、`ctxlist`、`get_default_context`）は `NO_IMPLEMENT` です。`create_operation_list` は[インタフェースリポジトリ](ifr.md#call-through-the-dii)の `OperationDef` から引数を作ります。
 
 詳しくは [dii-dsi.md](https://github.com/rustorb/rustorb/blob/main/docs/dii-dsi.md) を見てください。

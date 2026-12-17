@@ -7,6 +7,7 @@ rustorb is a set of crates on crates.io. It needs **Rust 1.85** or later
 | --- | --- |
 | [`rustorb-core`](https://crates.io/crates/rustorb-core) | the ORB: `Orb`, the POA, Any, TypeCode, valuetypes, DII/DSI |
 | [`rustorb-naming`](https://crates.io/crates/rustorb-naming) | CosNaming stubs (`NamingContext`, `NamingContextExt`) and the `rustorb-names` daemon |
+| [`rustorb-ifr`](https://crates.io/crates/rustorb-ifr) | the read-only [Interface Repository](../guides/ifr.md): the `rustorb-ifr` daemon, IFR client stubs |
 | [`rustorb-codegen`](https://crates.io/crates/rustorb-codegen) | runs `rustorb-idl -brust` from a build script |
 | `rustorb-cdr`, `rustorb-giop` | CDR and GIOP, used by the core |
 | `rustorb-ffi` | the C ABI that the C++ and Java bindings use |
@@ -14,19 +15,19 @@ rustorb is a set of crates on crates.io. It needs **Rust 1.85** or later
 ## Add the crates
 
 ```sh
-cargo add rustorb-core@0.6 rustorb-naming@0.6
-cargo add --build rustorb-codegen@0.2
+cargo add rustorb-core@0.10 rustorb-naming@0.10
+cargo add --build rustorb-codegen@0.10
 ```
 
 or by hand in `Cargo.toml`:
 
 ```toml
 [dependencies]
-rustorb-core = "0.6"
-rustorb-naming = "0.6"     # if you use the naming service
+rustorb-core = "0.10"
+rustorb-naming = "0.10"     # if you use the naming service
 
 [build-dependencies]
-rustorb-codegen = "0.2"
+rustorb-codegen = "0.10"
 ```
 
 ## Install the IDL compiler

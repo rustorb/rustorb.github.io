@@ -62,6 +62,7 @@ plugins:
             The POA: POA
             Any and valuetypes: Any と valuetype
             DII and DSI: DII と DSI
+            Interface Repository: インタフェースリポジトリ
             Callback AMI: コールバック AMI
             Transports: 通信路
             Timeouts and SyncScope: タイムアウトと SyncScope
@@ -131,6 +132,7 @@ nav:
       - The POA: guides/poa.md
       - Any and valuetypes: guides/any-valuetype.md
       - DII and DSI: guides/dii-dsi.md
+      - Interface Repository: guides/ifr.md
       - Callback AMI: guides/ami.md
       - Transports: guides/transports.md
       - Timeouts and SyncScope: guides/timeouts.md

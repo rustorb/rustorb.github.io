@@ -44,6 +44,7 @@ rustorb は IIOP、SSLIOP、omniORB の Unix ドメインソケットの上で G
 - **型**: Any、TypeCode、DynAny、`fixed`、`long double`、valuetype（custom、truncatable、box、`supports`）、abstract interface
 - **ネーミングサービス**: CosNaming のクライアントとサーバ、`rustorb-names` デーモン（omniNames と相互に使えます。永続化つき）
 - **非同期呼び出し**: Python・C++・Java・C#・C・Ruby のコールバック型 AMI（`sendc_` と返事のハンドラ、`rustorb-idl -Wbami`）、Rust の非同期 API
+- **インタフェースリポジトリ**: 読み取り専用の `rustorb-ifr` デーモン、`_get_interface` と `create_operation_list`、IDL に書き戻す `rustorb-ifr2idl`
 - **その他**: DII / DSI と Portable Interceptors（すべての言語）、ポリシー、呼び出しタイムアウトと oneway の `SyncScope`、omniORBpy の `omniORB.URI`
 
 ## 対応言語
@@ -58,7 +59,7 @@ rustorb は IIOP、SSLIOP、omniORB の Unix ドメインソケットの上で G
 | C99 | OMG の C マッピング | GitHub Release の `rustorb-c` | `rustorb-idl -bc` |
 | Ruby 3.0+ | OMG の Ruby マッピング（RCLM 1.2） | `gem install rustorb` | `rustorb-idl -bruby` |
 
-現在の版は **0.9.0** です（[リリースノート](https://github.com/rustorb/rustorb/releases/tag/v0.9.0)、[変更履歴](https://github.com/rustorb/rustorb/blob/main/CHANGELOG.md)）。1.0 までは、マイナーバージョンが上がると API が変わることがあります。
+現在の版は **0.10.0** です（[リリースノート](https://github.com/rustorb/rustorb/releases/tag/v0.10.0)、[変更履歴](https://github.com/rustorb/rustorb/blob/main/CHANGELOG.md)）。1.0 までは、マイナーバージョンが上がると API が変わることがあります。
 
 ## ライセンス
 

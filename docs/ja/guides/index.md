@@ -7,6 +7,7 @@
 -   **[POA](poa.md)**: ポリシー、オブジェクト ID、永続的な参照、POA マネージャと `POAManagerFactory`
 -   **[Any と valuetype](any-valuetype.md)**: 任意の型の値と、値渡しのオブジェクト（共有されるかどうか）
 -   **[DII と DSI](dii-dsi.md)**: 生成コードなしで操作を呼び出し、受け付ける
+-   **[インタフェースリポジトリ](ifr.md)**: IDL を実行中に配り、複数のホストから読み、IDL に書き戻す
 -   **[コールバック AMI](ami.md)**: すぐに戻り、返事をハンドラで受け取る呼び出し
 -   **[通信路](transports.md)**: TLS、Unix ドメインソケット、クライアントの接続を使ったコールバック、NAT の内側のアドレス
 -   **[タイムアウトと SyncScope](timeouts.md)**: 呼び出しが待つ時間と、oneway 呼び出しが戻るとき

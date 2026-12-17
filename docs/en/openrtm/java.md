@@ -16,7 +16,7 @@ JDK 22+ and Ant.
 pip install rustorb-idl
 git clone -b claude/project-thread-gcvvku https://github.com/rustorb/OpenRTM-aist-Java.git
 cd OpenRTM-aist-Java/jp.go.aist.rtm.RTC
-ant buildAllRustOrb -Drustorb.jar=/path/to/rustorb-0.9.0.jar
+ant buildAllRustOrb -Drustorb.jar=/path/to/rustorb-0.10.0.jar
 ```
 
 The IDL files are compiled with `rustorb-idl -bjava -Wbidlj_names`, which
